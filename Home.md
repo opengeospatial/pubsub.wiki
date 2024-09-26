@@ -2,16 +2,16 @@ Inaugural meeting of re-chartered PubSub SWG 2024-09-26, 14:00 UTC
 
 Minutes
 
-Attendees
-Chris Little Convenor
-Peter Vretanos Co-convenor
-Tom Kralidis
-Clemens Portele
-Christophe Noel
-Jim Antonwisse
-Gobe Hobona
+Attendees:
+* Chris Little Convenor
+* Peter Vretanos Co-convenor
+* Tom Kralidis
+* Clemens Portele
+* Christophe Noel
+* Jim Antonwisse
+* Gobe Hobona
 
-1. Agree Agenda: Agreed
+1. Agenda: Agreed
 
 2. Elect Chair and Co-chairs: Tom Kralidis as Chair, Peter Vretanos & Clemens Portele as Co-Chairs
 
