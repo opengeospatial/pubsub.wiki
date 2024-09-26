@@ -7,7 +7,7 @@ Chris Little Convenor
 Peter Vretanos Co-convenor
 Tom Kralidis
 Clemens Portele
-Christophe
+Christophe Noel
 Jim Antonwisse
 Gobe Hobona
 
@@ -25,11 +25,11 @@ Gobe Hobona
 
 5. Draft workplan:
 
-    Tom will circulate links to background documents and charter deliverables
+    Tom will circulate links to background documents, such as [OGC API-EDR](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/blob/master/extensions/pubsub/standard/document.adoc), [API discussion paper](https://docs.ogc.org/dp/23-013.html) and [Charter deliverables](https://portal.ogc.org/files/?artifact_id=106803)
 
     Peter will raise Issue on GitHub repo requesting requirements and issues
 
-    Gobe will discuss approval of still draft, but complete, PubSub White Paper
+    Gobe will discuss approval of still draft, but complete, [PubSub white paper](https://docs.ogc.org/DRAFTS/20-081.html#_message_object)
 
 6. Any Other Business: None
 
