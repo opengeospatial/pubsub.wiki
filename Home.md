@@ -4,9 +4,10 @@ Draft Agenda
 
 1. Agree Agenda
 
-2. Elect Chair and Co-chairs
+2. Elect Chair and Co-chairs Tom a Chair, Peter & Clemens as Co-Chairs
 
-3. Agree meeting schedule
+3. Agree meeting schedule: fortnightly. Day of Week: Wed am (09:00 - 10:00 EDT) start 23 Oct
+2024 GoToMeeting in Pprtal
 
 4. Set up comms tools: mailing list, GitHub repo, etc
 
