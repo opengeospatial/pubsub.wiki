@@ -15,7 +15,7 @@ Draft Agenda
 
     Tom will circulate links to background documents and charter deliverables
 
-    Peter will raise Issue requesting requirements and issue
+    Peter will raise Issue requesting requirements and issues
 
 6. Any Other Business
 
