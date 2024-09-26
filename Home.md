@@ -8,7 +8,7 @@ Attendees:
 * Tom Kralidis
 * Clemens Portele
 * Christophe Noel
-* Jim Antonwisse
+* Jim Antonisse
 * Gobe Hobona
 
 1. Agenda: Agreed
