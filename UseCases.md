@@ -5,6 +5,7 @@ This page describes use cases to help identify requirements for OGC API Publish-
 # Discovery metadata updates
 
 Name: Tom Kralidis
+
 Date: 2025-01-21
 
 Related issues (if any):
@@ -22,6 +23,7 @@ As an OGC API - Records client, I want to be notified of new/updated/deleted rec
 # Client side filtering
 
 Name: Tom Kralidis
+
 Date: 2025-01-21
 
 Related issues (if any):
