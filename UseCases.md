@@ -4,7 +4,7 @@ This page describes use cases to help identify requirements for OGC API Publish-
 
 # Discovery metadata updates
 
-Name: Tom Kralidis
+Name: Tom Kralidis (for Matthias Mohr)
 
 Date: 2025-01-21
 
