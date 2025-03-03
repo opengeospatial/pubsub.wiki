@@ -30,7 +30,7 @@ Related issues (if any):
 - TBD
 
 ## User story
-As a broker client, I want to be able to filter message payloads (when not possible via a topic structure), so that I can only process / action payloads matching a given criteria.
+As a broker client, I want to be able to filter message payloads (when not possible via a topic structure), so that I can process / action only payloads matching a given criteria.
 
 ## Acceptance criteria
 <!-- provide 1..n acceptance criteria to help further understand the requirement -->
