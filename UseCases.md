@@ -37,3 +37,19 @@ As a broker client, I want to be able to filter message payloads (when not possi
 - [ ] server is able to provide description of Pub/Sub capabilities
 - [ ] server is able to advertise supported filters within message payload structure
 - [ ] client is able to parse/filter a well known message payload
+
+# Data delivery
+
+Name: Stefan Schliebner 
+
+Date: 2025-06-25
+
+Related issues (if any):
+- TBD
+
+## User story
+As data producer, I want to be able to provide a data delivery service via a subscription, so that users can receive custom data delivery by a push mechanism.  This includes allowing a user to define a set of parameters
+- area of interest
+- feature of choce
+- rhythm/cadence of delivery (weekly, monthly)
+- additional parameters as required (format, compression)
