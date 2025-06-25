@@ -50,6 +50,6 @@ Related issues (if any):
 ## User story
 As data producer, I want to be able to provide a data delivery service via a subscription, so that users can receive custom data delivery by a push mechanism.  This includes allowing a user to define a set of parameters
 - area of interest
-- feature of choce
+- feature(s) of choice
 - rhythm/cadence of delivery (weekly, monthly)
 - additional parameters as required (format, compression)
