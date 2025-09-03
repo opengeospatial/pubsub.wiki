@@ -1,6 +1,7 @@
 # Meetings
 
 > Note: list order is date descending
+* [2025-09-17](Meeting-2025-09-17)
 * [2025-09-03](Meeting-2025-09-03)
 * [2025-07-09](Meeting-2025-07-09)
 * [2025-06-11](Meeting-2025-06-11)
