@@ -1,0 +1,18 @@
+The following is a list of the meetings planned for engagement between the PubSub SWG and the named OGC API SWG.
+
+1. OGC API - Features (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Connected Systems (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Environmental Data Retrieval (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Records (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Processes (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC SensorThings API (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Common (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Coverages (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Maps (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Tiles (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Styles (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Routes (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Discrete Global Grid Systems (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Moving Features (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - Joins (Date and time of meeting YYYY-MM-DD HH:mm UTC)
+1. OGC API - 3D GeoVolumes (Date and time of meeting YYYY-MM-DD HH:mm UTC)
